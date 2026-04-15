@@ -1,4 +1,4 @@
-# /feature — A Structured Workflow Skill for Claude Code
+# /feature — A Structured Workflow for Claude Code
 
 Stop letting your AI coding agent freestyle. This is a single prompt that transforms Claude Code into a disciplined software engineer that plans before it codes, gets its own work reviewed, and ships clean PRs.
 
@@ -6,7 +6,7 @@ Stop letting your AI coding agent freestyle. This is a single prompt that transf
 
 When you type `/feature add dark mode support`, Claude will:
 
-1. **Scan your codebase** — Launches a sub-agent to find reusable code, similar patterns, and potential conflicts *before* writing a single line
+1. **Scan your codebase** — Launches a sub-agent to find reusable code, scimilar patterns, and potential conflicts *before* writing a single line
 2. **Clarify before coding** — Asks focused questions in a loop until it actually understands what you want (no more "I assumed you meant...")
 3. **Write a plan and get it reviewed** — Drafts an implementation plan, then spawns 3 independent AI reviewers (Security, Quality, Devil's Advocate) to tear it apart
 4. **Build the approved plan** — Implements exactly what was agreed, reusing existing code from the scan
@@ -24,15 +24,15 @@ It also auto-detects whether you're **building something new** or **fixing a bug
 Copy-paste this into Claude Code:
 
 ```
-Set up the /feature skill for my project from https://github.com/mentiora-ai/claude-feature-skill — clone the repo, copy feature.md and checklist.md into .claude/commands/, then verify the setup works by confirming both files exist and /feature would be available as a slash command.
+Set up the /feature workflow for my project from https://github.com/mentiora-ai/claude-feature-workflow — clone the repo, copy feature.md and checklist.md into .claude/commands/, then verify the setup works by confirming both files exist and /feature would be available as a slash command.
 ```
 
 **Option 2 — Do it yourself:**
 
 ```bash
 mkdir -p .claude/commands
-curl -o .claude/commands/feature.md https://raw.githubusercontent.com/mentiora-ai/claude-feature-skill/main/feature.md
-curl -o .claude/commands/checklist.md https://raw.githubusercontent.com/mentiora-ai/claude-feature-skill/main/checklist.md
+curl -o .claude/commands/feature.md https://raw.githubusercontent.com/mentiora-ai/claude-feature-workflow/main/feature.md
+curl -o .claude/commands/checklist.md https://raw.githubusercontent.com/mentiora-ai/claude-feature-workflow/main/checklist.md
 ```
 
 Either way, type `/feature <description>` in Claude Code and you're running.
